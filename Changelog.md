@@ -4,6 +4,8 @@
 * Harrell-Davis quantile estimator
 * Shift and Ratio functions
 
+*Date: TBA*
+
 # v0.1.0
 
 The initial release of Perfolizer and Perfolizer.Tool packages.
@@ -14,3 +16,5 @@ It includes the following algorithms:
 * Multimodality detection
 * Range Quantile Queries
 * QuickSelectAdaptive
+
+*Date: March 04, 2020*
