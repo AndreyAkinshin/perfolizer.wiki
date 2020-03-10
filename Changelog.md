@@ -1,10 +1,10 @@
-# v0.2.0 (Upcoming)
+# v0.2.0
 
 * Strong assembly naming
 * Harrell-Davis quantile estimator
 * Shift and Ratio functions
 
-*Date: TBA*
+*Date: March 10, 2020*
 
 # v0.1.0
 
