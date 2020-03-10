@@ -1,3 +1,9 @@
+# v0.2.0 (Upcoming)
+
+* Strong assembly naming
+* Harrell-Davis quantile estimator
+* Shift and Ratio functions
+
 # v0.1.0
 
 The initial release of Perfolizer and Perfolizer.Tool packages.
