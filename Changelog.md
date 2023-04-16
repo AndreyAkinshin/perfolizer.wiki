@@ -1,3 +1,9 @@
+## v0.3.2
+
+Maintenance release
+
+*Date: April 16, 2023*
+
 ## v0.3.1
 
 * Improve HodgesLehmannEstimator
