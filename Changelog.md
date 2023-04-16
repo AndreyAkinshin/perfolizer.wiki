@@ -1,8 +1,16 @@
+## v0.3.1
+
+* Improve HodgesLehmannEstimator
+
+*Date: April 16, 2023*
+
 ## v0.3.0
 
 * Major API refactoring
 * Introduce a bunch of new algorithms
 * The command-line tool `Perfolzier.Tool` has been suspended/deprecated since there are no many active users of this tool. This decision can be reconsidered once the library API is stabilized.
+
+*Date: April 3, 2023*
 
 ## v0.2.1
 
